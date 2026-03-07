@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infraestructura TI y Cloud Computing - Uniempresarial</title>
+    <link rel="icon" type="image/png" href="https://uniempresarial.edu.co/wp-content/uploads/2024/05/cropped-Recurso-3-32x32.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="./logo.png" alt="Logo Uniempresarial" class="logo">
+            <h1>Infraestructura TI y Cloud Computing</h1>
+            <p class="subtitle">Resumen del curso - Ingeniería de Software (Semestre 2)</p>
+        </header>
+
+        <main>
+            <!-- Introducción -->
+            <section class="intro card">
+                <h2>📘 Sobre el curso</h2>
+                <p>Este espacio académico te prepara para <strong>implementar infraestructuras TI</strong> utilizando sistemas operativos, plataformas de virtualización y servicios en la nube, con el fin de desplegar aplicaciones en entornos productivos.</p>
+                <p><strong>Resultados de aprendizaje:</strong></p>
+                <ul>
+                    <li>✅ Analizar sistemas operativos y herramientas de servidor.</li>
+                    <li>✅ Evaluar plataformas de virtualización y contenedorización.</li>
+                    <li>✅ Desplegar y administrar infraestructura TI en la nube.</li>
+                </ul>
+            </section>
+
+            <!-- Módulo 1: Fundamentos de Infraestructura TI y Sistemas Operativos -->
+            <section class="module">
+                <h2 class="module-title">📁 Módulo 1: Fundamentos de Infraestructura TI</h2>
+                <div class="cards-grid">
+                    <!-- Flip Card 1: Infraestructura TI -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🖥️ Infraestructura TI</h3>
+                                <p>Componentes esenciales</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Hardware:</strong> Servidores, almacenamiento.</p>
+                                <p><strong>Software:</strong> SO, middleware, bases de datos.</p>
+                                <p><strong>Red:</strong> Routers, switches, protocolos.</p>
+                                <p><strong>Data Centers:</strong> Refrigeración, energía.</p>
+                                <p><strong>Seguridad:</strong> Firewalls, IAM, cifrado.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 2: Tipos de infraestructura -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🏗️ Tipos de infraestructura</h3>
+                                <p>Local vs Virtualizada vs Nube</p>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Local (On-Premise):</strong> Control total, alto CapEx.</p>
+                                <p><strong>Virtualizada:</strong> Hipervisor, consolidación.</p>
+                                <p><strong>Nube (Cloud):</strong> Pago por uso, elasticidad.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 3: SO para servidores -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🐧 Windows vs Linux Server</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Linux:</strong> CLI, open source, Docker, cloud.</p>
+                                <p><strong>Windows Server:</strong> GUI, Active Directory, .NET.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 4: Servicios básicos -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🌐 Servicios de servidor</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Web:</strong> Apache, Nginx.</p>
+                                <p><strong>BD:</strong> MySQL, PostgreSQL.</p>
+                                <p><strong>Archivos:</strong> FTP, SMB.</p>
+                                <p><strong>Despliegue:</strong> Ambientes DEV, QA, PROD.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 2: Virtualización y Plataformas de Infraestructura -->
+            <section class="module">
+                <h2 class="module-title">📁 Módulo 2: Virtualización y Contenedores</h2>
+                <div class="cards-grid">
+                    <!-- Flip Card 5: Virtualización -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🔲 Virtualización</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Hipervisor Tipo 1:</strong> Bare metal (VMware ESXi, Hyper-V).</p>
+                                <p><strong>Hipervisor Tipo 2:</strong> Hosteado (VirtualBox).</p>
+                                <p><strong>Beneficios:</strong> Consolidación, snapshots, aislamiento.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 6: Contenedores -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🐳 Docker</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Imagen:</strong> Plantilla inmutable.</p>
+                                <p><strong>Contenedor:</strong> Instancia en ejecución.</p>
+                                <p><strong>Volumen:</strong> Persistencia de datos.</p>
+                                <p><strong>Dockerfile:</strong> Receta para construir.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 7: VM vs Contenedores -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>⚖️ VM vs Contenedores</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>VM:</strong> Aislamiento total, SO propio, GB, minutos.</p>
+                                <p><strong>Contenedores:</strong> Comparten kernel, MB, segundos.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 8: Redes y almacenamiento virtual -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🌐 Redes virtuales</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Modos:</strong> NAT, puente, host-only, interna.</p>
+                                <p><strong>Almacenamiento:</strong> Thin vs Thick provisioning.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Módulo 3: Cloud Computing y Despliegue en Producción -->
+            <section class="module">
+                <h2 class="module-title">📁 Módulo 3: Cloud Computing</h2>
+                <div class="cards-grid">
+                    <!-- Flip Card 9: Modelos de servicio -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>☁️ IaaS, PaaS, SaaS</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>IaaS:</strong> Infraestructura (EC2, VMs).</p>
+                                <p><strong>PaaS:</strong> Plataforma (Render, Heroku).</p>
+                                <p><strong>SaaS:</strong> Software (Gmail, Office 365).</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 10: Modelos de despliegue -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🌍 Nube pública, privada, híbrida</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>Pública:</strong> AWS, Azure, GCP.</p>
+                                <p><strong>Privada:</strong> Exclusiva, control total.</p>
+                                <p><strong>Híbrida:</strong> Combina ambas.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 11: Proveedores -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🏢 AWS, Azure, GCP</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>AWS:</strong> Mayor cuota, más servicios.</p>
+                                <p><strong>Azure:</strong> Integración Microsoft.</p>
+                                <p><strong>GCP:</strong> Big Data, Kubernetes nativo.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Flip Card 12: Red y seguridad cloud -->
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <div class="flip-card-front">
+                                <h3>🔐 VPC, IAM, S3</h3>
+                            </div>
+                            <div class="flip-card-back">
+                                <p><strong>VPC:</strong> Red privada virtual (subredes públicas/privadas).</p>
+                                <p><strong>IAM:</strong> Gestión de accesos.</p>
+                                <p><strong>S3:</strong> Almacenamiento de objetos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Botón interactivo -->
+            <div class="action">
+                <button id="actionButton" class="btn">🎓 ¿Qué aprenderás en la actividad final?</button>
+            </div>
+
+            <!-- Reflexión final (oculta hasta que se hace clic) -->
+            <div id="reflexion" class="reflexion-card hidden">
+                <h3>🚀 Actividad final: Despliegue en la nube</h3>
+                <p>En la actividad final del módulo 3, pondrás en práctica todo lo aprendido:</p>
+                <ul>
+                    <li>✅ Elegir una plataforma cloud (Render, AWS, Azure, GCP).</li>
+                    <li>✅ Desplegar esta misma aplicación web estática.</li>
+                    <li>✅ Configurar red y seguridad (firewall, VPC).</li>
+                    <li>✅ Aplicar conceptos de almacenamiento (S3, volúmenes).</li>
+                    <li>✅ Monitorear logs y controlar costos.</li>
+                    <li>✅ Justificar decisiones técnicas (modelo IaaS/PaaS, por qué Render, etc.).</li>
+                </ul>
+                <p><strong>¡El conocimiento se demuestra desplegando!</strong></p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 - Curso Infraestructura TI y Cloud Computing | Uniempresarial</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

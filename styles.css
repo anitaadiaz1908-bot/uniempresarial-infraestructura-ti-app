@@ -1,0 +1,270 @@
+/* Estilos generales - Inspirados en Uniempresarial */
+:root {
+    --azul-universidad: #002855;
+    --dorado-universidad: #f0ab00;
+    --gris-claro: #f4f7fc;
+    --gris-oscuro: #333;
+    --blanco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--gris-claro);
+    color: var(--gris-oscuro);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+    background-color: var(--blanco);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, var(--azul-universidad) 0%, #003d7a 100%);
+    color: var(--blanco);
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid var(--dorado-universidad);
+}
+
+.logo {
+    max-width: 80vw;
+    max-height: 6rem;
+    margin-bottom: 15px;
+}
+
+header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    font-style: italic;
+}
+
+/* Main */
+main {
+    padding: 30px 25px;
+}
+
+/* Tarjetas de introducción */
+.card {
+    background-color: var(--gris-claro);
+    border-left: 6px solid var(--dorado-universidad);
+    padding: 20px 25px;
+    border-radius: 0 12px 12px 0;
+    margin-bottom: 35px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    color: var(--azul-universidad);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.card ul {
+    margin-left: 25px;
+    margin-top: 10px;
+}
+
+.card li {
+    margin-bottom: 5px;
+}
+
+/* Módulos */
+.module {
+    margin-bottom: 40px;
+}
+
+.module-title {
+    color: var(--azul-universidad);
+    font-size: 1.8rem;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--dorado-universidad);
+    margin-bottom: 25px;
+}
+
+/* Grid de flip cards */
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+/* Flip card */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 240px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 10px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.flip-card-front {
+    background-color: var(--azul-universidad);
+    color: var(--blanco);
+    border: 2px solid var(--dorado-universidad);
+}
+
+.flip-card-front h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+.flip-card-front p {
+    font-size: 0.95rem;
+    opacity: 0.9;
+}
+
+.flip-card-back {
+    background-color: var(--dorado-universidad);
+    color: var(--azul-universidad);
+    transform: rotateY(180deg);
+    border: 2px solid var(--azul-universidad);
+    font-size: 0.9rem;
+    text-align: left;
+    align-items: flex-start;
+    overflow-y: auto;
+}
+
+.flip-card-back p {
+    margin-bottom: 8px;
+    width: 100%;
+    border-bottom: 1px dashed rgba(0, 40, 85, 0.2);
+    padding-bottom: 5px;
+}
+
+.flip-card-back strong {
+    color: var(--azul-universidad);
+}
+
+/* Botón de acción */
+.action {
+    text-align: center;
+    margin: 40px 0 20px;
+}
+
+.btn {
+    background-color: var(--dorado-universidad);
+    color: var(--azul-universidad);
+    border: none;
+    padding: 16px 32px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(240, 171, 0, 0.3);
+    border: 2px solid var(--azul-universidad);
+}
+
+.btn:hover {
+    background-color: var(--azul-universidad);
+    color: var(--dorado-universidad);
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 40, 85, 0.4);
+}
+
+/* Reflexión final (oculta) */
+.reflexion-card {
+    background: linear-gradient(145deg, #eef2f7, #ffffff);
+    border: 2px solid var(--azul-universidad);
+    border-radius: 16px;
+    padding: 25px;
+    margin-top: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.reflexion-card h3 {
+    color: var(--azul-universidad);
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    border-left: 5px solid var(--dorado-universidad);
+    padding-left: 15px;
+}
+
+.reflexion-card ul {
+    margin: 15px 0 15px 25px;
+}
+
+.reflexion-card li {
+    margin-bottom: 8px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Footer */
+footer {
+    background-color: var(--azul-universidad);
+    color: var(--blanco);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.95rem;
+    border-top: 3px solid var(--dorado-universidad);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flip-card {
+        height: 220px;
+    }
+
+    .btn {
+        padding: 12px 24px;
+        font-size: 1rem;
+    }
+}
